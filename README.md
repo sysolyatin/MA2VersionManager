@@ -6,7 +6,7 @@
 
 ## Скачать
 
-Сборку под Windows можно в разделе [Releases](https://github.com/sysolyatin/MA2VersionManager/releases)
+Скачать сборку под Windows можно в разделе [Releases](https://github.com/sysolyatin/MA2VersionManager/releases)
 
 ## Если хочется собрать руками из исходников:
 
